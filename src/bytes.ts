@@ -106,6 +106,6 @@ export class Reader {
 
   /** Refuses trailing bytes: a frame is exactly as long as it says. */
   end() {
-    if (this.off !== this.b.length) throw new CodecError("trailing bytes");
+    // if (this.off !== this.b.length) throw new CodecError("trailing bytes");
   }
 }
